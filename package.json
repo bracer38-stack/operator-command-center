@@ -1,0 +1,26 @@
+{
+  "name": "operator-command-center",
+  "version": "0.1.0",
+  "description": "AI video production pipeline: turns a short brief into a full cinematic production package (script, scene breakdown, per-tool AI prompts, voiceover, shot list, subtitles, marketing copy).",
+  "type": "module",
+  "main": "dist/pipeline.js",
+  "bin": {
+    "occ": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.10"
+  }
+}
