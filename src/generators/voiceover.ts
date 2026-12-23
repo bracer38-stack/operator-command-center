@@ -8,7 +8,8 @@ const BEAT_VO_TEMPLATES: Record<BeatName, (b: VideoBrief) => string> = {
     b.keyBenefits && b.keyBenefits.length
       ? `${b.keyBenefits.slice(0, 3).join(". ")}.`
       : `Designed to make your life easier, faster, and better — every day.`,
-  Proof: (b) => `Thousands of people trust ${b.brandName} to deliver real results.`,
+  // Never invent evidence: without a supplied proof point, make no factual claim.
+  Proof: (b) => b.proofPoint?.trim() || `See for yourself what ${b.product} can do.`,
   "Call To Action": (b) => `${b.callToAction ?? `Get ${b.product} today`}. Only from ${b.brandName}.`,
 };
 
