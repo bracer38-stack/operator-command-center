@@ -44,6 +44,8 @@ export interface VideoBrief {
   product: string;
   targetAudience?: string;
   keyBenefits?: string[];
+  /** A true, supportable claim for the Proof scene, e.g. "Rated 4.8 stars by 2,000 customers." */
+  proofPoint?: string;
   tone?: string;
   callToAction?: string;
   durationSecondsOverride?: number;

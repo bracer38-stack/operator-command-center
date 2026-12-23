@@ -42,8 +42,11 @@ This writes to `output/<project-name>/`:
 ### Writing a brief
 
 See `examples/brief.sample.json`. Required fields: `projectName`, `objective`, `platform`,
-`brandName`, `product`. Optional: `targetAudience`, `keyBenefits`, `tone`, `callToAction`,
+`brandName`, `product`. Optional: `targetAudience`, `keyBenefits`, `proofPoint`, `tone`, `callToAction`,
 `durationSecondsOverride`, `aspectRatioOverride`, `wardrobeNotes`, `locationNotes`, `musicNotes`.
+
+Use `proofPoint` for a claim you can back up, such as `"Rated 4.8 stars by 2,000 customers."` It becomes
+the voiceover line for the Proof scene. Without it, that scene uses a neutral line that makes no claim.
 
 Supported objectives: `product_sales`, `brand_awareness`, `app_demo`, `educational`,
 `podcast_promo`, `social_ad`, `luxury_commercial`, `real_estate`, `fitness`, `fashion`,
