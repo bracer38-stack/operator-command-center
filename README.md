@@ -55,6 +55,18 @@ Supported objectives: `product_sales`, `brand_awareness`, `app_demo`, `education
 Supported platforms: `instagram_reels`, `tiktok`, `youtube_shorts`, `linkedin`, `facebook`,
 `pinterest`, `website_hero`, `google_play`, `app_store`, `tv_commercial`.
 
+## YouTube skills
+
+`.claude/skills/` holds twelve Claude skills for running a YouTube channel: `/yt-script`, `/yt-hook`,
+`/yt-title`, `/yt-thumb`, `/yt-shorts`, `/yt-seo`, `/yt-reply`, `/yt-retention`, `/yt-ideas`, `/yt-stats`,
+`/yt-plan` and `/yt-human`. Open a new Claude Code session in this project to use them.
+
+- They are copied unmodified from [pedrambuilds/youtube-agent-skill](https://github.com/pedrambuilds/youtube-agent-skill)
+  (MIT) at commit `81ff0e0`. They do not update themselves; review changes before copying a newer version.
+- The scripts need Python 3. `/yt-thumb` and `/yt-shorts` also need FFmpeg.
+- `/yt-reply`, `/yt-retention`, `/yt-stats` and `/yt-plan` need Claude connected to your own Chrome.
+- Your voice, channel and retention notes are saved in `~/.claude/youtube/`, outside this repository.
+
 ## Development
 
 ```bash
